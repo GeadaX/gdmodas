@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GD Multimarcas</title>
+
+    <link rel="stylesheet" href="Site.css">
+
+    <!-- Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- MENU -->
+        <nav>
+
+            <div class="logo">
+                <h2>GD MULTIMARCAS</h2>
+            </div>
+
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#faq">Faq</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- HEADER -->
+        <header id="inicio">
+
+            <div class="center">
+                <img src="./img/GD 2.png" alt="Logo GD">
+            </div>
+
+            <h1>ESTILO • CONFORTO • QUALIDADE</h1>
+
+            <p>
+                As melhores peças para elevar sua autoestima.
+            </p>
+
+            <a href="https://wa.link/q9mk02" class="btn" target="_blank">
+                Comprar Agora
+            </a>
+
+        </header>
+
+        <!-- PRODUTOS -->
+        <section class="produtos" id="produtos">
+
+            <h2>🔥 Produtos em Destaque</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <img src="./img/produto1.jpg" alt="">
+                    <h3>Conjunto Zara</h3>
+                </div>
+
+                <div class="card">
+                    <img src="./img/produto2.jpg" alt="">
+                    <h3>Camisa Real Madrid</h3>
+                </div>
+
+                <div class="card">
+                    <img src="./img/produto3.jpg" alt="">
+                    <h3>Shorts Sarja - Nike</h3>
+                </div>
+
+                <div class="card">
+                    <img src="./img/produto4.jpg" alt="">
+                    <h3>Shorts elastano Dri Fit - Nike</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SOBRE -->
+        <section class="sobre hidden" id="sobre">
+
+            <h2>🌍 Sobre Nós</h2>
+
+            <p>
+                Olá! Nós somos uma loja de roupas masculinas fundada no dia 11 de Maio de 2026,
+                cujos donos são Gustavo Geada e Daniel Geada, nascidos e criados no Rio de Janeiro - RJ.
+
+                Estamos aqui para proporcionar conforto, qualidade e estilo.
+                Fundamos esta loja visando realçar sua autoestima e fazer com
+                que você tenha uma loja de confiança, com preços que cabem no seu bolso.
+            </p>
+
+        </section>
+
+        <!-- AVALIAÇÕES -->
+        <section class="avaliacoes hidden">
+
+            <h2>⭐ Avaliações</h2>
+
+            <div class="review">
+                <p>
+                    “Qualidade absurda, tecido muito confortável.
+                    Com certeza comprarei novamente.”
+                </p>
+
+                <span>— João Pedro</span>
+            </div>
+
+            <div class="review">
+                <p>
+                    “Entrega rápida e roupa muito bonita.”
+                </p>
+
+                <span>— Lucas Henrique</span>
+            </div>
+
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq hidden" id="faq">
+
+            <h2>❓ Dúvidas Frequentes</h2>
+
+            <div class="faq-item">
+                <h4>Vocês têm loja física?</h4>
+                <p>Não, no momento estamos trabalhando apenas com a loja virtual.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Como funcionam as entregas?</h4>
+                <p>As entregas são realizadas via Uber Flash ou Correios.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Quais formas de pagamento?</h4>
+                <p>Estamos aceitando crédito, débito Pix ou dinheiro (à vista ou parcelado).</p>
+            </div>
+
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contato hidden" id="contato">
+
+            <h2>📞 Contato</h2>
+
+            <div class="contato-links">
+
+                <a href="https://wa.link/q9mk02" target="_blank">
+                    WhatsApp
+                </a>
+
+                <a href="https://www.instagram.com/gdmodas.021/" target="_blank">
+                    Instagram
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- PAGAMENTOS -->
+        <section class="pagamentos hidden">
+
+            <h2>💲 Formas de pagamento</h2>
+
+            <div class="imagens">
+                <img src="./img/pix.png" alt="Pix">
+                <img src="./img/visa.jpg" alt="Visa">
+                <img src="./img/mastercard.png" alt="Mastercard">
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>
+                © 2026 GD Multimarcas - Todos os direitos reservados.
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- SCROLL SUAVE PREMIUM -->
+    <script>
+
+        // SCROLL SUAVE
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+            anchor.addEventListener('click', function (e) {
+
+                e.preventDefault();
+
+                const target = document.querySelector(this.getAttribute('href'));
+
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+
+            });
+
+        });
+
+        // ANIMAÇÃO AO ROLAR
+
+        const observer = new IntersectionObserver((entries) => {
+
+            entries.forEach((entry) => {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+
+            });
+
+        });
+
+        const hiddenElements = document.querySelectorAll('.hidden');
+
+        hiddenElements.forEach((el) => observer.observe(el));
+
+    </script>
+
+</body>
+
+</html>
